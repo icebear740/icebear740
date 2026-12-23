@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/v3-hero.svg" width="100%" alt="REIVAL — Full Stack Developer. Building beyond the web.">
+  <img src="./assets/v3-hero-ffh.svg" width="100%" alt="REIVAL — Full Stack Developer. Building beyond the web.">
   <br>
   <a href="https://icebear740.github.io/Porto/">Portfolio</a> &nbsp; / &nbsp;
   <a href="https://github.com/icebear740?tab=repositories">Repositories</a> &nbsp; / &nbsp;
