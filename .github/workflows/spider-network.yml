@@ -1,0 +1,43 @@
+name: Spider Network
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reival-spider-network
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate spider network
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_spider.py
+
+      - name: Commit if changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/v3-spider-network.svg
+          if git diff --cached --quiet; then
+            echo 'Spider network unchanged.'
+            exit 0
+          fi
+          git commit -m 'chore: update spider contribution network'
+          git pull --rebase
+          git push

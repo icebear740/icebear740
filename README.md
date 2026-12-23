@@ -1,65 +1,37 @@
 <div align="center">
-  <img src="./assets/reival-banner.svg" width="100%" alt="REIVAL — Full Stack Developer">
+  <img src="./assets/v3-hero.svg" width="100%" alt="REIVAL — Full Stack Developer. Building beyond the web.">
   <br>
-  <a href="https://icebear740.github.io/Porto/">Portfolio</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/icebear740?tab=repositories">Repositories</a>
-  &nbsp; / &nbsp;
+  <a href="https://icebear740.github.io/Porto/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://github.com/icebear740?tab=repositories">Repositories</a> &nbsp; / &nbsp;
   <a href="https://github.com/icebear740?tab=overview">Activity</a>
 </div>
 
-<br>
-
 ## About
 
-I'm **Reival Muhamad Asyari Uzzukru**, a Full Stack Developer based in Indonesia.
-
-I build web applications that connect clean interfaces with dependable backend systems. My experience includes enterprise HRIS, corporate websites, content management systems, and business process automation.
-
-Currently building **REZELLA**, an AI-powered lifestyle platform, while exploring system architecture and DevOps.
+<img src="./assets/v3-about.svg" width="100%" alt="Behind the Mask. Reival Muhamad Asyari Uzzukru, Full Stack Developer in Indonesia. Enterprise HRIS, corporate sites, CMS and business process automation. Building REZELLA, exploring architecture and DevOps.">
 
 ## Selected work
 
-| Project | Focus |
-| :--- | :--- |
-| **REZELLA** · In development | AI-assisted nutrition and lifestyle planning for Gen Z. |
-| **Enterprise HRIS** · Professional work | Employee management, recruitment, approvals, and workflow automation. |
-| **Anyar Group** · Professional work | Corporate website, admin CMS, media, and API integration. |
-| **[Aurora Smart Building](https://github.com/icebear740/Aurora-Smart-building-frontend)** | Frontend development for a smart building project. |
-| **[Coffee Tree](https://github.com/icebear740/coffee-tree)** | Web frontend project. |
+<img src="./assets/v3-projects.svg" width="100%" alt="Mission Files. REZELLA: AI lifestyle platform in development. Enterprise HRIS: recruitment, approvals and automation. Anyar Group: corporate site, CMS and API. Aurora Smart Building: frontend. Coffee Tree: web frontend.">
+
+[View Aurora Smart Building](https://github.com/icebear740/Aurora-Smart-building-frontend) · [View Coffee Tree](https://github.com/icebear740/coffee-tree) · [View portfolio](https://icebear740.github.io/Porto/)
 
 ## Toolkit
 
-**Application development**
-
-<img src="https://skillicons.dev/icons?i=laravel,php,react,js,mysql,tailwind,vite,git&theme=dark" alt="Laravel, PHP, React, JavaScript, MySQL, Tailwind CSS, Vite, Git" height="42">
-
-**Currently exploring**
-
-<img src="https://skillicons.dev/icons?i=linux,githubactions,threejs&theme=dark" alt="Linux, GitHub Actions, Three.js" height="42">
+<img src="./assets/v3-toolkit.svg" width="100%" alt="Web Arsenal. Laravel, PHP, React, JavaScript, MySQL, Tailwind, Vite and Git. Exploring Linux, GitHub Actions and Three.js.">
 
 ## GitHub Statistics
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-dark.svg" width="100%" alt="GitHub Statistics">
+  <img src="./assets/stats-dark.svg" width="100%" alt="Public GitHub contributions, streak, repositories, stars and languages">
 </picture>
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
-  <img src="./assets/snake-dark.svg" alt="GitHub contribution snake animation" width="100%">
-</picture>
+<img src="./assets/v3-spider-network.svg" width="100%" alt="Animated Spider Network showing my actual GitHub contribution calendar.">
 
-<div align="right">
-  <sub><a href="https://github.com/icebear740?tab=overview">View GitHub activity and contributions ↗</a></sub>
-</div>
+[View GitHub activity and contributions](https://github.com/icebear740?tab=overview)
 
----
-
-<div align="center">
-  <sub>Always learning. Always building.</sub>
-</div>
+<img src="./assets/v3-footer.svg" width="100%" alt="Always learning. Always building.">

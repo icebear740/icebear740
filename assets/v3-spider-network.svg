@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="Contribution data will appear after Spider Network workflow runs.">
+<title>Spider Network</title><defs>
+<linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172c50"/><stop offset="1" stop-color="#080f20"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f04c58"/><stop offset="1" stop-color="#9b1732"/></linearGradient>
+<pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#f4e9de" opacity=".14"/></pattern>
+<clipPath id="frame"><rect width="1000" height="110" rx="14"/></clipPath>
+</defs><g clip-path="url(#frame)"><rect width="1000" height="110" fill="url(#navy)"/><text x="31" y="43" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f5f1e7" font-weight="800" text-anchor="start" >Spider Network</text><text x="31" y="75" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#a7bad9" font-weight="400" text-anchor="start" >Run the Spider Network workflow to generate your real contribution graph.</text></g><rect x=".5" y=".5" width="999" height="109" rx="14" fill="none" stroke="#34517c"/></svg>
