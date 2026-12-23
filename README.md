@@ -38,6 +38,18 @@ Currently building **REZELLA**, an AI-powered lifestyle platform, while explorin
 
 <img src="https://skillicons.dev/icons?i=linux,githubactions,threejs&theme=dark" alt="Linux, GitHub Actions, Three.js" height="42">
 
+## GitHub Statistics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=icebear740&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icebear740&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=icebear740&theme=transparent&hide_border=true" />
+</div>
+
 ## Activity
 
 <picture>
