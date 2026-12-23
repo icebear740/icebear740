@@ -1,52 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
   <title id="title">REIVAL — Full Stack Developer</title>
-  <desc id="desc">Monochrome developer identity banner with an abstract orbital grid and animated cursor. Design with intent. Build with purpose.</desc>
+  <desc id="desc">Classic red and navy comic-inspired developer banner, with custom spider emblem and web motifs.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#191b1f"/>
-      <stop offset="1" stop-color="#090a0c"/>
+    <linearGradient id="back" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#101c3a"/>
+      <stop offset="1" stop-color="#07101e"/>
     </linearGradient>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M30 0H0V30" stroke="#c3c8d1" stroke-opacity=".07" fill="none"/>
+    <linearGradient id="red" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ee3949"/>
+      <stop offset=".55" stop-color="#c21933"/>
+      <stop offset="1" stop-color="#8e1029"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#fdf6ed" opacity=".18"/>
     </pattern>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#a7b2c1" stop-opacity=".19"/>
-      <stop offset="1" stop-color="#a7b2c1" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="frame"><rect width="1000" height="310" rx="15"/></clipPath>
+    <clipPath id="frame"><rect width="1000" height="310" rx="14"/></clipPath>
+    <clipPath id="redclip"><path d="M650 0H1000V310H526Z"/></clipPath>
     <style>
-      .cursor { animation: blink 1.2s steps(2,start) infinite; }
-      @keyframes blink { to { opacity: 0; } }
-      @media(prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+      .blink { animation: cursor 1.15s steps(2,start) infinite; }
+      .pulse { animation: glow 3s ease-in-out infinite; }
+      @keyframes cursor { to { opacity: 0; } }
+      @keyframes glow { 0%,100% {opacity:.72} 50% {opacity:1} }
+      @media(prefers-reduced-motion:reduce) {.blink,.pulse {animation:none}}
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="310" fill="url(#bg)"/>
-    <rect x="560" width="440" height="310" fill="url(#grid)"/>
-    <ellipse cx="800" cy="148" rx="200" ry="160" fill="url(#glow)"/>
-    <g fill="none" stroke="#a8b1bd" stroke-width="1">
-      <circle cx="800" cy="149" r="102" opacity=".25"/>
-      <circle cx="800" cy="149" r="74" opacity=".35"/>
-      <circle cx="800" cy="149" r="42" opacity=".45"/>
-      <ellipse cx="800" cy="149" rx="142" ry="48" transform="rotate(-36 800 149)" opacity=".52"/>
-      <ellipse cx="800" cy="149" rx="142" ry="48" transform="rotate(36 800 149)" opacity=".35"/>
-      <path d="M650 149H950M800 20V280" stroke-dasharray="3 7" opacity=".35"/>
-      <path d="M796 149h8m-4 -4v8" stroke="#f5f5f5" stroke-width="1.8"/>
+    <rect width="1000" height="310" fill="url(#back)"/>
+    <path d="M0 245 101 180 101 235 195 186 195 310H0Z" fill="#294778" opacity=".24"/>
+    <path d="M626 0H1000V310H501Z" fill="#4267ae" opacity=".8"/>
+    <path d="M650 0H1000V310H526Z" fill="url(#red)"/>
+    <g clip-path="url(#redclip)">
+      <rect x="526" width="474" height="310" fill="url(#dots)"/>
+      <g stroke="#481229" stroke-width="1.5" fill="none" opacity=".55">
+        <path d="M827 153 637 -30M827 153 770 -30M827 153 895 -30M827 153 1050 -10M827 153 1050 153M827 153 1050 330M827 153 887 330M827 153 766 330M827 153 590 330M827 153 580 153"/>
+        <path d="M788 116Q808 121 815 99Q836 117 845 99Q851 123 873 116Q863 139 886 153Q864 166 873 190Q850 181 845 207Q828 190 808 207Q807 181 788 190Q796 166 768 153Q797 141 788 116Z"/>
+        <path d="M751 79Q785 91 805 47Q826 82 864 47Q869 90 919 79Q892 130 945 153Q891 177 919 230Q869 217 864 258Q828 221 791 258Q788 215 751 230Q766 180 710 153Q765 129 751 79Z"/>
+        <path d="M713 42Q765 56 790 -5Q827 47 883 -5Q897 59 965 42Q933 112 1009 153Q938 192 965 267Q901 250 883 311Q830 260 775 311Q760 250 713 267Q736 194 650 153Q733 110 713 42Z"/>
+      </g>
+      <circle cx="827" cy="153" r="104" fill="#15233f" opacity=".17"/>
+      <circle cx="827" cy="153" r="104" fill="none" stroke="#ffb0a5" stroke-opacity=".42" stroke-width="1.5"/>
+      <g class="pulse" transform="translate(827 153)" fill="#0b1833">
+        <path d="M-9 -29Q0 -42 9 -29L12 -6 21 12 0 51 -21 12 -12 -6Z"/>
+        <path d="M-12 -20 -25 -39 -43 -67 -51 -62 -39 -27 -17 -9ZM12 -20 25 -39 43 -67 51 -62 39 -27 17 -9Z"/>
+        <path d="M-17 -8 -40 -19 -73 -48 -79 -37 -53 -4 -20 6ZM17 -8 40 -19 73 -48 79 -37 53 -4 20 6Z"/>
+        <path d="M-19 8 -53 16 -81 50 -71 56 -42 29 -11 20ZM19 8 53 16 81 50 71 56 42 29 11 20Z"/>
+        <path d="M-12 24 -32 48 -43 80 -34 84 -20 57 -2 38ZM12 24 32 48 43 80 34 84 20 57 2 38Z"/>
+      </g>
     </g>
-    <g fill="#e8ecf2">
-      <circle cx="800" cy="47" r="3"/>
-      <circle cx="874" cy="149" r="3"/>
-      <circle cx="716" cy="205" r="3"/>
-      <circle cx="842" cy="149" r="2"/>
-    </g>
-    <rect x="44" y="43" width="7" height="7" rx="1" fill="#e1e5eb"/>
-    <text x="63" y="51" fill="#bec3cb" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="2">DEVELOPER PORTFOLIO</text>
-    <text x="40" y="152" fill="#f6f7f8" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="99" letter-spacing="-5">REIVAL.</text>
-    <text x="46" y="188" fill="#b8bec7" font-family="ui-monospace,Consolas,monospace" font-size="16" letter-spacing="2.5">FULL STACK DEVELOPER</text>
-    <rect class="cursor" x="315" y="175" width="9" height="16" fill="#e1e5eb"/>
-    <path d="M44 220H536" stroke="#777e88" stroke-opacity=".4"/>
-    <text x="44" y="251" fill="#f0f1f3" font-family="Arial,Helvetica,sans-serif" font-size="19">Design with intent. Build with purpose.</text>
-    <text x="44" y="278" fill="#a2a8b2" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="1">INDONESIA / SOFTWARE ENGINEERING</text>
+    <path d="M650 0 526 310" stroke="#f2e9dd" stroke-width="3" opacity=".85"/>
+    <rect x="40" y="36" width="9" height="9" fill="#e8394c" rx="1"/>
+    <text x="60" y="45" fill="#d6e1f5" font-size="12" font-family="Consolas,monospace" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+    <text x="37" y="151" fill="#e63849" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-style="italic" font-size="95" letter-spacing="-5" opacity=".78">REIVAL.</text>
+    <text x="33" y="146" fill="#f9f6ee" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-style="italic" font-size="95" letter-spacing="-5">REIVAL.</text>
+    <text x="44" y="184" fill="#ec5362" font-family="Consolas,monospace" font-size="15" letter-spacing="2.4">FULL STACK DEVELOPER</text>
+    <rect class="blink" x="314" y="170" width="7" height="16" fill="#ec5362"/>
+    <path d="M44 210H485" stroke="#7590bb" stroke-opacity=".55"/>
+    <text x="44" y="245" fill="#f1eee9" font-family="Arial,Helvetica,sans-serif" font-size="20">Design with intent. Build with purpose.</text>
+    <text x="44" y="274" fill="#99b0d6" font-family="Consolas,monospace" font-size="11" letter-spacing="1.2">INDONESIA / SOFTWARE ENGINEERING</text>
+    <path d="M0 306H526L529 298H0Z" fill="#ce263c"/>
   </g>
-  <rect x=".5" y=".5" width="999" height="309" rx="15" fill="none" stroke="#85909c" stroke-opacity=".3"/>
+  <rect x=".5" y=".5" width="999" height="309" rx="14" fill="none" stroke="#557bb8" stroke-opacity=".65"/>
 </svg>

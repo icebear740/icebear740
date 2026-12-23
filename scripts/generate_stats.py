@@ -142,7 +142,8 @@ def collect(login, today):
     return data
 
 def palette(dark):
-    return ("#101216","#171a20","#363b45","#f2f4f7","#a5acb8",["#e1e5eb","#a9b2c0","#7b8798","#586475","#414a57","#303946"]) if dark else ("#ffffff","#f4f5f7","#d4d8df","#171a20","#505b69",["#26303e","#485666","#6c7a8c","#8693a3","#a5afbb","#c6ced7"])
+    return ("#0b1429","#142447","#344e7c","#f5f4ec","#b4c6e4",["#e9394f","#3d74c1","#f2a1aa","#729cdb","#903047","#a3b8d8"]) if dark else ("#ffffff","#edf2f9","#c5d1e7","#142347","#526586",["#bd1733","#2455a3","#dc7b87","#6a8fc8","#853249","#a5b6d0"])
+
 
 def render(data, dark, changed):
     bg,panel,stroke,fg,muted,colors=palette(dark)
@@ -150,7 +151,7 @@ def render(data, dark, changed):
        f'<rect x="1" y="1" width="998" height="333" rx="16" fill="{bg}" stroke="{stroke}"/>']
     def text(x,y,value,size=15,color=fg,weight="400",anchor="start"):
         p.append(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>')
-    text(32,42,"Development activity",24,fg,"700")
+    text(32,42,"Development activity",24,colors[0],"700")
     text(968,42,"PUBLIC PROFILE / REIVAL",12,muted,"600","end")
     metrics=[("Contributions",data["contributions"],"Rolling 12 months"),
              ("Current streak",data["current"],"Days"),
@@ -161,7 +162,7 @@ def render(data, dark, changed):
         x=32+i*189
         p.append(f'<rect x="{x}" y="67" width="180" height="99" rx="9" fill="{panel}" stroke="{stroke}"/>')
         text(x+13,91,label,13,muted,"600")
-        text(x+13,125,f"{n:,}",27,fg,"700")
+        text(x+13,125,f"{n:,}",27,colors[0] if i==0 else fg,"700")
         text(x+13,148,desc,11,muted)
     text(32,199,"Repository languages",16,fg,"700")
     text(968,199,"Public, non-fork · code bytes",12,muted,"400","end")
