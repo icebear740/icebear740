@@ -4,7 +4,7 @@
 <style>.static{display:none}@media(prefers-reduced-motion:reduce){.replay{display:none}.static{display:inline}}</style>
 <rect x="1" y="1" width="998" height="317" rx="14" fill="url(#bg)" stroke="#395782"/>
 <text x="31" y="39" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#f5f1e7" text-anchor="start">Spider Network</text>
-<text x="969" y="39" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#ff6e80" text-anchor="end">1,168 contributions · rolling year</text>
+<text x="969" y="39" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#ff6e80" text-anchor="end">1,169 contributions · rolling year</text>
 <text x="65" y="79" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#a7bad9" text-anchor="start">Jan</text>
 <text x="150" y="79" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#a7bad9" text-anchor="start">Feb</text>
 <text x="218" y="79" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#a7bad9" text-anchor="start">Mar</text>
@@ -754,7 +754,7 @@
 </rect>
 <rect x="932.000" y="145.000" width="13.500" height="13.500" rx="2.6" fill="#c82a45"><title>18 contributions on December 23rd.</title>
 </rect>
-<rect x="932.000" y="162.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>2 contributions on December 24th.</title>
+<rect x="932.000" y="162.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>3 contributions on December 24th.</title>
 </rect>
 </g><g class="replay">
 <rect x="48.000" y="94.000" width="13.500" height="13.500" rx="2.6" fill="#172642"><title>No contributions on December 21st.</title>
@@ -1616,7 +1616,7 @@
 <rect x="932.000" y="145.000" width="13.500" height="13.500" rx="2.6" fill="#c82a45"><title>18 contributions on December 23rd.</title>
 <animate attributeName="fill" values="#c82a45;#c82a45;#172642;#172642" keyTimes="0;0.94737838;0.95037838;1" dur="52s" repeatCount="indefinite"/>
 </rect>
-<rect x="932.000" y="162.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>2 contributions on December 24th.</title>
+<rect x="932.000" y="162.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>3 contributions on December 24th.</title>
 <animate attributeName="fill" values="#3d5890;#3d5890;#172642;#172642" keyTimes="0;0.94991892;0.95291892;1" dur="52s" repeatCount="indefinite"/>
 </rect>
 </g>
