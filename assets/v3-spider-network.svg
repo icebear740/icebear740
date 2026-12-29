@@ -750,6 +750,8 @@
 </rect>
 <rect x="932.000" y="111.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>4 contributions on December 28th.</title>
 </rect>
+<rect x="932.000" y="128.000" width="13.500" height="13.500" rx="2.6" fill="#172642"><title>No contributions on December 29th.</title>
+</rect>
 </g><g class="replay">
 <rect x="48.000" y="94.000" width="13.500" height="13.500" rx="2.6" fill="#172642"><title>No contributions on December 28th.</title>
 </rect>
@@ -1607,6 +1609,8 @@
 </rect>
 <rect x="932.000" y="111.000" width="13.500" height="13.500" rx="2.6" fill="#3d5890"><title>4 contributions on December 28th.</title>
 <animate attributeName="fill" values="#3d5890;#3d5890;#172642;#172642" keyTimes="0;0.94229730;0.94529730;1" dur="52s" repeatCount="indefinite"/>
+</rect>
+<rect x="932.000" y="128.000" width="13.500" height="13.500" rx="2.6" fill="#172642"><title>No contributions on December 29th.</title>
 </rect>
 </g>
 <g class="replay" transform="translate(54.7500 100.7500)">
