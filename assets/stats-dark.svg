@@ -4,11 +4,11 @@
 <text x="968" y="42" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#b4c6e4" text-anchor="end">PUBLIC PROFILE / REIVAL</text>
 <rect x="32" y="67" width="180" height="99" rx="9" fill="#142447" stroke="#344e7c"/>
 <text x="45" y="91" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#b4c6e4" text-anchor="start">Contributions</text>
-<text x="45" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#e9394f" text-anchor="start">1,183</text>
+<text x="45" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#e9394f" text-anchor="start">1,187</text>
 <text x="45" y="148" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Rolling 12 months</text>
 <rect x="221" y="67" width="180" height="99" rx="9" fill="#142447" stroke="#344e7c"/>
 <text x="234" y="91" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#b4c6e4" text-anchor="start">Current streak</text>
-<text x="234" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#f5f4ec" text-anchor="start">3</text>
+<text x="234" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#f5f4ec" text-anchor="start">4</text>
 <text x="234" y="148" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Days</text>
 <rect x="410" y="67" width="180" height="99" rx="9" fill="#142447" stroke="#344e7c"/>
 <text x="423" y="91" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#b4c6e4" text-anchor="start">Longest streak</text>
@@ -16,7 +16,7 @@
 <text x="423" y="148" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Days · last 12 months</text>
 <rect x="599" y="67" width="180" height="99" rx="9" fill="#142447" stroke="#344e7c"/>
 <text x="612" y="91" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#b4c6e4" text-anchor="start">Repositories</text>
-<text x="612" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#f5f4ec" text-anchor="start">19</text>
+<text x="612" y="125" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#f5f4ec" text-anchor="start">18</text>
 <text x="612" y="148" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Public · owned</text>
 <rect x="788" y="67" width="180" height="99" rx="9" fill="#142447" stroke="#344e7c"/>
 <text x="801" y="91" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#b4c6e4" text-anchor="start">Total stars</text>
@@ -24,18 +24,18 @@
 <text x="801" y="148" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Public repositories</text>
 <text x="32" y="199" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#f5f4ec" text-anchor="start">Repository languages</text>
 <text x="968" y="199" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" fill="#b4c6e4" text-anchor="end">Public, non-fork · code bytes</text>
-<rect x="32.000" y="212" width="709.793" height="9" fill="#e9394f"/>
-<rect x="741.793" y="212" width="122.013" height="9" fill="#3d74c1"/>
-<rect x="863.806" y="212" width="41.352" height="9" fill="#f2a1aa"/>
-<rect x="905.158" y="212" width="37.170" height="9" fill="#729cdb"/>
-<rect x="942.328" y="212" width="12.572" height="9" fill="#903047"/>
-<rect x="954.900" y="212" width="13.100" height="9" fill="#a3b8d8"/>
+<rect x="32.000" y="212" width="711.999" height="9" fill="#e9394f"/>
+<rect x="743.999" y="212" width="122.392" height="9" fill="#3d74c1"/>
+<rect x="866.391" y="212" width="41.481" height="9" fill="#f2a1aa"/>
+<rect x="907.872" y="212" width="37.285" height="9" fill="#729cdb"/>
+<rect x="945.157" y="212" width="10.756" height="9" fill="#903047"/>
+<rect x="955.913" y="212" width="12.087" height="9" fill="#a3b8d8"/>
 <circle cx="37" cy="242" r="4.5" fill="#e9394f"/>
 <text x="48" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f5f4ec" text-anchor="start">PHP</text>
-<text x="312" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">75.8%</text>
+<text x="312" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">76.1%</text>
 <circle cx="352" cy="242" r="4.5" fill="#3d74c1"/>
 <text x="363" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f5f4ec" text-anchor="start">Jupyter Notebook</text>
-<text x="627" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">13.0%</text>
+<text x="627" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">13.1%</text>
 <circle cx="667" cy="242" r="4.5" fill="#f2a1aa"/>
 <text x="678" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f5f4ec" text-anchor="start">TypeScript</text>
 <text x="942" y="246" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">4.4%</text>
@@ -44,11 +44,11 @@
 <text x="312" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">4.0%</text>
 <circle cx="352" cy="265" r="4.5" fill="#903047"/>
 <text x="363" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f5f4ec" text-anchor="start">HTML</text>
-<text x="627" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">1.3%</text>
+<text x="627" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">1.1%</text>
 <circle cx="667" cy="265" r="4.5" fill="#a3b8d8"/>
 <text x="678" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f5f4ec" text-anchor="start">Other</text>
-<text x="942" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">1.4%</text>
+<text x="942" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#b4c6e4" text-anchor="end">1.3%</text>
 <path d="M32 290H968" stroke="#344e7c"/>
 <text x="32" y="313" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="start">Updated when data changes · GitHub public calendar + REST API</text>
-<text x="968" y="313" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="end">Data changed: 2026-12-30 UTC</text>
+<text x="968" y="313" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#b4c6e4" text-anchor="end">Data changed: 2026-12-31 UTC</text>
 </svg>
